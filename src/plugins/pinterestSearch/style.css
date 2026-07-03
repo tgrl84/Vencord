@@ -1,0 +1,154 @@
+.vc-pinterest-popover {
+    width: 440px;
+    height: 560px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(57, 58, 65, 1);
+    border: 1px solid var(--background-modifier-accent);
+
+    border-radius: 8px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+
+    overflow: hidden;
+}
+
+.vc-pinterest-searchbar {
+    display: flex;
+    gap: 8px;
+
+    padding: 12px;
+
+    background: var(--background-secondary);
+    border-bottom: 1px solid var(--background-modifier-accent);
+}
+
+.vc-pinterest-inputWrap {
+    flex: 1;
+    min-width: 0;
+}
+
+.vc-pinterest-status {
+    min-height: 18px;
+
+    padding: 6px 12px;
+
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.vc-pinterest-grid {
+    flex: 1;
+
+    column-count: 4;
+    column-gap: 8px;
+
+    padding: 8px;
+
+    overflow-y: auto;
+
+    background: var(--background-primary);
+}
+
+.vc-pinterest-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+.vc-pinterest-grid::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thin-thumb);
+    border-radius: 999px;
+}
+
+.vc-pinterest-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.vc-pinterest-card {
+    display: inline-block;
+    width: 100%;
+
+    margin-bottom: 8px;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    position: relative;
+
+    background: var(--background-secondary);
+
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+
+    transition:
+        transform 120ms ease,
+        filter 120ms ease;
+}
+
+.vc-pinterest-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+
+    transition: transform 150ms ease;
+}
+
+.vc-pinterest-card:hover {
+    transform: scale(1.03);
+    filter: brightness(1.08);
+}
+
+.vc-pinterest-card:hover img {
+    transform: scale(1.05);
+}
+
+.vc-pinterest-cardOverlay {
+    display: none !important;
+}
+
+.vc-pinterest-actions {
+    padding: 10px;
+
+    display: flex;
+    justify-content: center;
+
+    background: var(--background-secondary);
+    border-top: 1px solid var(--background-modifier-accent);
+}
+
+.vc-pinterest-card .vc-pinterest-favorite-star {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    z-index: 1;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vc-pinterest-favorite-star svg {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 700px) {
+    .vc-pinterest-grid {
+        column-count: 3;
+    }
+}
+
+@media (max-width: 500px) {
+    .vc-pinterest-grid {
+        column-count: 2;
+    }
+}
